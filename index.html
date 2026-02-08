@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>LUXY SHOP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="left">
+    <h2 class="logo">LUXY SHOP</h2>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <div class="nav-links" id="navLinks">
+    <select id="categoryFilter">
+      <option value="all">All</option>
+      <option value="Saree">Saree</option>
+      <option value="Kurti">Kurti</option>
+      <option value="Kids">Kids</option>
+    </select>
+
+    <select id="sortPrice">
+      <option value="default">Sort</option>
+      <option value="low">Low to High</option>
+      <option value="high">High to Low</option>
+    </select>
+
+    <input type="text" id="search" placeholder="Search">
+    <a href="cart.html">🛒 <span id="cartCount">0</span></a>
+  </div>
+</nav>
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+
+<section class="banner">
+  <h1>Lowest Prices Best Quality</h1>
+</section>
+
+<section class="products" id="productList"></section>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
